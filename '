@@ -1,0 +1,17 @@
+import { Pool } from "pg";
+import { AddUserRT, UserRepositoryIF } from "../../Domains/user/type";
+import { IdGeneratorIF } from "../../Applications/idGenetator";
+import { RegisterUserPayload } from "../../Domains/user/entites/type";
+
+const tableName: string = "users";
+const queryText = {};
+class UserRepository implements UserRepositoryIF {
+  private pool: typeof Pool;
+  private idGen: IdGeneratorIF;
+  constructor(pool: typeof Pool, idGen: IdGeneratorIF) {
+    this.pool = pool;
+    this.idGen = idGen;
+  }
+
+  public async addUser(registerUser: RegisterUserPayload): Promise<AddUserRT> {}
+}

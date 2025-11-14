@@ -1,0 +1,7 @@
+// Jest Snapshot v1, https://jestjs.io/docs/snapshot-testing
+
+exports[`TokenManagerIF should throw error when calling unimplementedmethod: AUTHENTICATION_TOKEN_MANAGER.METHOD_NOT_IMPLEMENTED 1`] = `"AUTHENTICATION_TOKEN_MANAGER.METHOD_NOT_IMPLEMENTED"`;
+
+exports[`TokenManagerIF should throw error when calling unimplementedmethod: AUTHENTICATION_TOKEN_MANAGER.METHOD_NOT_IMPLEMENTED 2`] = `"AUTHENTICATION_TOKEN_MANAGER.METHOD_NOT_IMPLEMENTED"`;
+
+exports[`TokenManagerIF should throw error when calling unimplementedmethod: AUTHENTICATION_TOKEN_MANAGER.METHOD_NOT_IMPLEMENTED 3`] = `"AUTHENTICATION_TOKEN_MANAGER.METHOD_NOT_IMPLEMENTED"`;
